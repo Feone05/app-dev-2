@@ -1,0 +1,46 @@
+<footer class="main-footer">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>The Coffee Shop</h3>
+        <p>Premium coffee and delicious treats. Fresh brewed coffee, artisan pastries, and quality beverages.</p>
+        <div class="social-links">
+          <a href="#" class="social-link">Facebook</a>
+          <a href="#" class="social-link">Twitter</a>
+          <a href="#" class="social-link">Instagram</a>
+        </div>
+      </div>
+      
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a routerLink="/">Home</a></li>
+          <li><a routerLink="/product">Products</a></li>
+          <li><a routerLink="/customer">Customer Service</a></li>
+          <li><a routerLink="/contact">Contact Us</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-section">
+        <h4>Categories</h4>
+        <ul>
+          <li><a routerLink="/product" [queryParams]="{category: 'Coffee'}">Coffee</a></li>
+          <li><a routerLink="/product" [queryParams]="{category: 'Tea'}">Tea</a></li>
+          <li><a routerLink="/product" [queryParams]="{category: 'Pastries'}">Pastries</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-section">
+        <h4>Contact Info</h4>
+        <p>123 Hayes Street<br>
+        Makati City, Metro Manila</p>
+        <p>Phone: (555) 123-COFFEE<br>
+        Email: info@thecoffeeshop.com</p>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2024 The Coffee Shop. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
